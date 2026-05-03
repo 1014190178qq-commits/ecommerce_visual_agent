@@ -1,0 +1,14 @@
+# 全局配置
+agents:
+  trend_analyser:
+    model: "gpt-4-turbo"
+    temperature: 0.5
+  prompt_synthesizer:
+    model: "gpt-4-turbo"
+    template_path: "config/comfy_workflows/product_standard.json"
+  comfy_executor:
+    api_url: "http://127.0.0.1:8188/prompt"
+
+system:
+  log_level: "INFO"
+  simulation_mode: true
